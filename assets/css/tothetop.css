@@ -1,0 +1,23 @@
+/* ToTheTop styles */
+#ttt-button.ttt-button{
+	display:inline-flex;
+	align-items:center;
+	justify-content:center;
+	border:none;
+	border-radius:9999px;
+	background:rgba(255,255,255,0.95);
+	box-shadow:0 8px 30px rgba(0,0,0,0.12);
+	cursor:pointer;
+	opacity:0;
+	visibility:hidden;
+	transform:translateY(10px);
+	transition:opacity .22s ease, transform .22s ease, visibility .22s;
+	z-index:99999;
+	padding:0;
+}
+#ttt-button.ttt-visible{
+	opacity:1;
+	visibility:visible;
+	transform:translateY(0);
+}
+#ttt-button svg{ width:60%; height:60%; fill:currentColor; stroke:currentColor; }
